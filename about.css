@@ -1,0 +1,34 @@
+.contentabout-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contentabout-right img {
+    height: 300px;
+    /* border: 2px solid black; */
+    /* border-radius: 200px; */
+    z-index: 1;
+}
+
+.blogpost-meta{
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.authoe-info {
+    margin: 12px 0;
+}
+
+.authoe-info div{
+    padding: 4px 0;
+    font-family: var(--font2);
+}
+
+.social{
+    padding-right: 53px;
+    align-self: center;
+    cursor: pointer;
+}

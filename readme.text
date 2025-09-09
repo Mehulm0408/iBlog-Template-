@@ -1,0 +1,65 @@
+iBlog - A Responsive Blog Website
+iBlog is a front-end project for a clean, modern, and fully responsive blog website. It is built using pure HTML and CSS, demonstrating the effective use of Flexbox for layout and media queries for adaptability across different screen sizes, from desktops to mobile devices.
+
+Features
+Multi-Page Layout: Includes several pages for a complete user experience:
+
+Home Page (index.html): A landing page that displays featured articles and an introduction.
+
+Blog Post Page (blogpost.html): A dedicated layout for individual articles with social sharing icons.
+
+About Page (about.html): Provides information about the iBlog platform.
+
+Contact Page (contact.html): Features a clean and simple contact form.
+
+Search Page (search.html): A template page for displaying search results.
+
+Responsive Design: The layout fluidly adjusts for screens smaller than 1200px, ensuring a great user experience on tablets and mobile phones.
+
+Modern UI: Clean and reader-friendly design with a focus on content.
+
+CSS Flexbox: Used extensively for creating flexible and efficient page layouts.
+
+Technologies Used
+HTML5: For the structure and content of the website.
+
+CSS3: For styling, layout (Flexbox), and responsiveness (Media Queries).
+
+File Structure
+The project is organized into the following file structure:
+
+/
+|-- index.html       # Home page
+|-- about.html       # About page
+|-- contact.html     # Contact page
+|-- blogpost.html    # Single blog post page
+|-- search.html      # Search results page
+|
+|-- css/
+|   |-- style.css      # Main stylesheet for desktop view
+|   |-- mobile.css     # Styles for screens < 1200px
+|   |-- contact.css    # Styles specific to the contact page
+|   |-- about.css      # Styles specific to the about page
+|   |-- blogpost.css   # Styles specific to the blog post page
+|   |-- utils.css      # Utility classes for spacing, fonts, etc.
+|
+|-- img/               # Contains all images used in the project
+Getting Started
+To view or work on this project locally, follow these simple steps:
+
+Download the project files: Download the provided HTML, CSS, and image files and place them in a single project folder according to the file structure above.
+
+Open in Browser: Navigate to the project directory and open the index.html file in your preferred web browser (e.g., Chrome, Firefox, Safari).
+
+Responsive Design Implementation
+The website's responsiveness is handled primarily in mobile.css. A media query is used to apply specific styles for smaller screens, ensuring the content remains accessible and well-formatted.
+
+Breakpoint: The styles in mobile.css are applied for screen widths of 1200px or less.
+
+Key Responsive Changes:
+
+Columnar Layout: Major layout sections, such as the navigation bar and article containers (.home-article), switch their flex-direction from row to column.
+
+Dynamic Sizing: Widths are adjusted using viewport width (vw) units (e.g., .form-box input and textarea are set to 66vw) to better fit the screen.
+
+Element Hiding: Non-essential elements, like the main image on the homepage (.content-right), are hidden (display: none;) to save space and reduce clutter on smaller devices.
